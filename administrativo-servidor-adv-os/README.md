@@ -15,7 +15,7 @@ No Claude Desktop: Personalização → Plugins → + Adicionar → Adicionar ma
 No Claude Code (linha de comando), em um passo:
 
 ```
-/plugin install administrativo-servidor-adv-os --marketplace sbroggioadv/administrativo-servidor-adv-os-marketplace
+/plugin install administrativo-servidor-adv-os --marketplace Ia-Combativa-Market-Place/administrativo-servidor-adv-os-marketplace
 ```
 
 A interface e a linha de comando guardam marketplaces em caches separados: quem usa o Cowork instala pela interface.

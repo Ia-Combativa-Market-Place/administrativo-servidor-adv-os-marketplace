@@ -14,7 +14,7 @@ Apoio ao advogado em direito administrativo do servidor público e concursos fed
 2. **Personalização → Plugins → + Adicionar → Adicionar marketplace → Adicionar de um repositório**
 3. Cole a URL deste repositório:
    ```
-   https://github.com/sbroggioadv/administrativo-servidor-adv-os-marketplace
+   https://github.com/Ia-Combativa-Market-Place/administrativo-servidor-adv-os-marketplace
    ```
 4. **Sincronizar** → instalar `administrativo-servidor-adv-os`
 5. Escolha uma pasta privada por cliente e caso e rode `/administrativo-servidor-install`
